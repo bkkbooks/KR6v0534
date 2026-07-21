@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR6v0534/bkk/v1/markers/0
 seq: 0
 markers:
-  front:
+  body:
   - {type: page-break, offset: 0, content: '', id: KR6v0534_GA_000-a002a, ed: GA, 'n': a002a, source_xml_id: GA044.0047.a002a}
   - {type: line-break, offset: 0, content: '', id: KR6v0534_GA_000-a002a01, ed: GA, 'n': a002a01}
   - {type: xml-element, offset: 0, content: '', id: pGA044pa002a0101, name: p, role: open, attrs: {'xml:id': pGA044pa002a0101, style: 'margin-left:0em;text-indent:2em;'}}
@@ -300,6 +300,5 @@ markers:
   - {type: line-break, offset: 945, content: '', id: KR6v0534_GA_000-a010a08, ed: GA, 'n': a010a08}
   - {type: page-break, offset: 945, content: '', id: KR6v0534_GA_000-a011a, ed: GA, 'n': a011a, source_xml_id: GA044.0047.a011a}
   - {type: line-break, offset: 945, content: '', id: KR6v0534_GA_000-a011a01, ed: GA, 'n': a011a01}
-  body: []
   back: []
-hash: sha256:f8bd3e1b6f7d200009e95d0161baee02f5a99980ac0fa810ecdc3f195ccc071b
+hash: sha256:88f3698736874b1cb00d57966cb77926800969ad02874643b90f983c6d861f76

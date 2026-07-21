@@ -19,11 +19,11 @@ metadata:
     short: GA
 assets:
   parts:
-  - {seq: 0, filename: KR6v0534_000-GA.yaml, hash: 'sha256:64d729c58130ab78b6fede7ab03fced97f72a597161b1418584d8431c6186997'}
+  - {seq: 0, filename: KR6v0534_000-GA.yaml, hash: 'sha256:4419bda0ccd684634a2898d94f97d89334dac95ca4ccf4147c8fe09f7f97c959'}
   - {seq: 1, filename: KR6v0534_001-GA.yaml, hash: 'sha256:1fe7485a192c7bab2b7b16c1a563e39b4ccb3b89c1b24a35bf1a4e46c784df2d'}
   - {seq: 2, filename: KR6v0534_002-GA.yaml, hash: 'sha256:9ec8f7ec5e65a9c86301481877da429cb65db3aea6f1eb5c9946c15e3049e0ef'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0534_000-GA.markers.yaml, hash: 'sha256:999a9bbd630cff8091d71824c4bfd4506c786ebd4bbc465cec11030fb71ae834'}
+  - {seq: 0, role: markers, filename: assets/KR6v0534_000-GA.markers.yaml, hash: 'sha256:cfed1c0fba798747b64c9fab957a51e952b61de56ff3b38b4fc98d4d2f096238'}
   - {seq: 1, role: markers, filename: assets/KR6v0534_001-GA.markers.yaml, hash: 'sha256:2054e34201343bf68e33def9ca6b8a04774f995ae201201534b74d008d2d997a'}
   - {seq: 2, role: markers, filename: assets/KR6v0534_002-GA.markers.yaml, hash: 'sha256:ae9bbeed7240c517be568a13d61cf763848c3cc95cafbc301c2040819ca05045'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0534_GA_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 版本說明
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0534_GA_000-mulu-2
     span:
-    - front
+    - body
     - 554
     - 554
   label: 序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0534_GA_000-mulu-3
     span:
-    - front
+    - body
     - 907
     - 907
   label: 總目
@@ -1997,4 +1997,4 @@ table_of_contents:
   label: 潭柘岫雲寺第十七代慈雲普德律師
   type: mulu
   level: 1
-hash: sha256:9c847b44a116412413e3b1404e7d73d09399cfb8ce03ef3a00de5cd84ce0a3bf
+hash: sha256:8432702e1551074c2e5464390549f70353b00af6a4959e2dc3c0f583e5df1395
